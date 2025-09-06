@@ -1,0 +1,11 @@
+.prodcut{border:none ; display: flex
+;gap: 50px;}
+.card{margin: 20px;
+border: 1px solid wheat;border-radius: 20px;
+padding: 20px;text-align: center;color: aliceblue;font-size:large;}
+body{background-color: rgb(8, 85, 85);}
+h1{color: aliceblue;text-align:center}
+a{font-size: large;color: rgb(209, 209, 223);
+text-decoration: none;border: 1px solid white;
+border-radius: 20px;
+background-color: rgb(132, 109, 234);}
